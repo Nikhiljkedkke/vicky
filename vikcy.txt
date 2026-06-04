@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vicky Singapore | Premium Tips</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{
+background: radial-gradient(circle at 20% 20%, #1a1f3a, #050816 60%);
+color:white;
+text-align:center;
+overflow-x:hidden;
+position:relative;
+}
+
+/* GLOW BACKGROUND */
+body::before{
+content:'';
+position:fixed;
+width:500px;
+height:500px;
+background:radial-gradient(circle,#facc1530,transparent);
+top:-150px;
+left:-150px;
+filter:blur(120px);
+z-index:-1;
+animation:bgMove 10s infinite alternate;
+}
+
+body::after{
+content:'';
+position:fixed;
+width:400px;
+height:400px;
+background:radial-gradient(circle,#22c55e20,transparent);
+bottom:-150px;
+right:-150px;
+filter:blur(120px);
+z-index:-1;
+animation:bgMove 10s infinite alternate;
+}
+
+@keyframes bgMove{
+0%{transform:translate(0,0);}
+50%{transform:translate(20px,-20px);}
+100%{transform:translate(0,0);}
+}
+
+/* HERO */
+.hero{padding:40px 20px;}
+
+/* IMAGE */
+.hero img{
+width:260px;
+border-radius:50%;
+border:4px solid #facc15;
+box-shadow:0 0 20px #facc15,0 0 40px #facc15,0 0 80px #facc1530;
+animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-12px);}
+}
+
+h1{margin-top:20px;font-size:32px;}
+.gold{color:#facc15;}
+
+.desc{margin-top:10px;color:#cbd5e1;}
+
+.urgency{
+margin-top:10px;
+color:#22c55e;
+font-weight:600;
+}
+
+/* 🔥 TELEGRAM BUTTON */
+.btn{
+display:inline-flex;
+align-items:center;
+gap:10px;
+margin-top:20px;
+padding:18px 35px;
+background:linear-gradient(90deg,#facc15,#f59e0b);
+color:black;
+border-radius:50px;
+font-weight:bold;
+text-decoration:none;
+font-size:18px;
+position:relative;
+overflow:hidden;
+animation:pulse 1.5s infinite;
+}
+
+.tg-icon{
+background:white;
+border-radius:50%;
+padding:6px;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.btn::after{
+content:'';
+position:absolute;
+top:0;
+left:-100%;
+width:100%;
+height:100%;
+background:linear-gradient(120deg,transparent,rgba(255,255,255,0.8),transparent);
+transition:0.6s;
+}
+
+.btn:hover::after{left:100%;}
+
+@keyframes pulse{
+0%{box-shadow:0 0 0 0 rgba(250,204,21,0.8);}
+70%{box-shadow:0 0 0 25px rgba(250,204,21,0);}
+100%{box-shadow:0 0 0 0 rgba(250,204,21,0);}
+}
+
+/* STATS */
+.stats{
+display:flex;
+justify-content:center;
+gap:15px;
+margin-top:25px;
+flex-wrap:wrap;
+}
+
+.stat{
+background:#0f172a;
+padding:12px 18px;
+border-radius:10px;
+}
+
+.stat h2{color:#facc15;}
+
+/* FEATURES */
+.features{
+margin-top:40px;
+padding:20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:15px;
+}
+
+.card{
+background:#0f172a;
+padding:15px;
+border-radius:10px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+box-shadow:0 0 15px #facc15;
+}
+
+/* STICKY BUTTON */
+.sticky{
+position:fixed;
+bottom:15px;
+left:50%;
+transform:translateX(-50%);
+background:#facc15;
+color:black;
+padding:15px 35px;
+border-radius:50px;
+font-weight:bold;
+text-decoration:none;
+animation:pulse 1.4s infinite;
+}
+
+/* POPUP */
+.popup{
+position:fixed;
+bottom:80px;
+left:20px;
+background:#0f172a;
+padding:12px 18px;
+border-radius:10px;
+font-size:14px;
+opacity:0;
+transform:translateY(20px);
+transition:0.4s;
+border-left:4px solid #22c55e;
+}
+
+.popup.show{
+opacity:1;
+transform:translateY(0);
+}
+
+/* MOBILE */
+@media(max-width:600px){
+.hero img{width:200px;}
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<img src="https://i.ibb.co/Z1k1MJd0/6127218718803693867.jpg">
+
+<h1>Vicky <span class="gold">Singapore</span></h1>
+
+<p class="desc">
+Cricket & Tennis Tips | Strategy | Analysis | Win
+</p>
+
+<p class="urgency">🟢 12000+ users joined in last 10 minutes</p>
+
+<!-- 🔥 BUTTON WITH TELEGRAM ICON -->
+<a href="https://t.me/+cagN4ezKeQQ1ZDM1" class="btn">
+  <span class="tg-icon">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="black" viewBox="0 0 24 24">
+      <path d="M9.04 15.6l-.39 5.46c.56 0 .8-.24 1.08-.52l2.6-2.49 5.38 3.94c.99.55 1.69.26 1.96-.91l3.56-16.7h.01c.32-1.48-.54-2.06-1.51-1.7L1.57 9.27c-1.44.56-1.42 1.37-.25 1.73l5.68 1.77 13.18-8.31c.62-.4 1.18-.18.71.22"/>
+    </svg>
+  </span>
+  Join Telegram Channel
+</a>
+
+<section class="features">
+<div class="grid">
+<div class="card">⚡ Instant Updates</div>
+<div class="card">📊 Expert Analysis</div>
+<div class="card">🏏 Cricket Tips</div>
+<div class="card">🎾 Tennis Tips</div>
+</div>
+</section>
+
+<!-- 🔥 BUTTON WITH TELEGRAM ICON -->
+<a href="https://t.me/+cagN4ezKeQQ1ZDM1" class="btn">
+  <span class="tg-icon">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="black" viewBox="0 0 24 24">
+      <path d="M9.04 15.6l-.39 5.46c.56 0 .8-.24 1.08-.52l2.6-2.49 5.38 3.94c.99.55 1.69.26 1.96-.91l3.56-16.7h.01c.32-1.48-.54-2.06-1.51-1.7L1.57 9.27c-1.44.56-1.42 1.37-.25 1.73l5.68 1.77 13.18-8.31c.62-.4 1.18-.18.71.22"/>
+    </svg>
+  </span>
+  Join Telegram Channel
+  
+  <a href="https://t.me/+cagN4ezKeQQ1ZDM1" class="sticky">
+JOIN FREE TELEGRAM🚀
+</a>
+
+<div id="popup" class="popup">
+<p id="popup-text">Someone joined</p>
+</div>
+
+<script>
+const names=["Rahul","Amit","Vikas","Rohit","Ankit","Karan","Arjun"];
+
+function showPopup(){
+let popup=document.getElementById("popup");
+let text=document.getElementById("popup-text");
+
+let name=names[Math.floor(Math.random()*names.length)];
+let time=Math.floor(Math.random()*10)+1;
+
+text.innerText=name+" joined "+time+" sec ago 🔥";
+
+popup.classList.add("show");
+
+setTimeout(()=>{
+popup.classList.remove("show");
+},3000);
+}
+
+setInterval(showPopup,4000);
+</script>
+
+</body>
+</html>
